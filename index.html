@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pranav K — Design Portfolio (CAT Samples)</title>
+  <meta name="description" content="Event marketing and branding samples: posters, social graphics, and logo concepts." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <div class="brand">
+        <div class="brand__title">Pranav Kumar Kaliaperumal</div>
+        <div class="brand__subtitle">Design Portfolio — Event Marketing + Branding Samples</div>
+      </div>
+      <nav class="nav">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Links</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <h1>Campaign-ready graphics that drive student engagement.</h1>
+          <p>
+            This portfolio highlights promotional designs (posters, social content, and mockups) plus a logo exploration set.
+            Each piece includes a brief <strong>brand system breakdown</strong> (palette, typography, layout decisions, and tools).
+          </p>
+          <div class="chips">
+            <span class="chip">Posters</span>
+            <span class="chip">Instagram Squares</span>
+            <span class="chip">Stickers</span>
+            <span class="chip">Branding</span>
+          </div>
+        </div>
+        <div class="hero__stats">
+          <div class="stat">
+            <div class="stat__num" id="statCount">—</div>
+            <div class="stat__label">Featured pieces</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num">Canva • Adobe</div>
+            <div class="stat__label">Primary tools</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num">Print + Digital</div>
+            <div class="stat__label">Deliverable formats</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Work</h2>
+          <p>Filter by category, then click any tile for the full brand breakdown.</p>
+        </div>
+
+        <div class="filters" role="tablist" aria-label="Filters">
+          <button class="filter is-active" data-filter="All" role="tab" aria-selected="true">All</button>
+          <button class="filter" data-filter="Event Marketing" role="tab">Event Marketing</button>
+          <button class="filter" data-filter="Branding" role="tab">Branding</button>
+        </div>
+
+        <div id="grid" class="grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section section--alt">
+      <div class="wrap about">
+        <div>
+          <h2>About</h2>
+          <p>
+            I design promotional graphics with a focus on <strong>visual hierarchy</strong>, <strong>brand consistency</strong>, and
+            <strong>fast readability</strong> across print and social formats. My workflow emphasizes clear calls-to-action and
+            modular layouts that can be re-used across posters, Instagram posts, and event signage.
+          </p>
+          <ul class="bullets">
+            <li>Strengths: typography hierarchy, layout systems, campaign consistency</li>
+            <li>Tools: Canva, Adobe Photoshop, Adobe Illustrator</li>
+            <li>Formats: posters, social squares/stories, stickers, signage concepts</li>
+          </ul>
+        </div>
+        <div class="about__card">
+          <div class="about__cardTitle">How to use this site</div>
+          <ol class="steps">
+            <li>Browse the gallery and open a piece.</li>
+            <li>Review the brand breakdown (palette, type, layout, tools).</li>
+            <li>Share this site link in applications as your portfolio.</li>
+          </ol>
+          <div class="hint">Tip: Hosting on GitHub Pages takes ~2 minutes (instructions in README).</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="wrap contact">
+        <h2>Links</h2>
+        <div class="links">
+          <a class="linkbtn" href="mailto:pranavkkp4@gmail.com">Email</a>
+          <a class="linkbtn" href="https://www.linkedin.com/in/pranav-kumar-kaliaperumal" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="linkbtn" href="#" onclick="window.print(); return false;">Print / Save PDF</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div>© <span id="year"></span> Pranav Kumar Kaliaperumal • Design Portfolio</div>
+      <div class="footer__small">Made as a lightweight static site (HTML/CSS/JS) for fast review.</div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close="true"></div>
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-label="Work details">
+      <button class="modal__close" aria-label="Close" data-close="true">✕</button>
+      <div class="modal__content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

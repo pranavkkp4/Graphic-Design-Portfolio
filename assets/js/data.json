@@ -1,0 +1,254 @@
+[
+  {
+    "id": "hiring",
+    "title": "Student Graphic Designer \u2014 Hiring Poster",
+    "category": "Event Marketing",
+    "format": "Poster (Vertical)",
+    "file": "/mnt/data/A73FC31F-14B3-4BE4-92F6-BF04CC9C8FE2.jpeg",
+    "summary": "Recruitment-style poster emphasizing clarity, urgency, and value props (paid + flexible).",
+    "typography": [
+      "Bold condensed display for headline (e.g., Bebas Neue/Anton style)",
+      "Clean geometric sans for details (e.g., Montserrat/Inter)"
+    ],
+    "layout": [
+      "High-contrast headline block",
+      "Icon-led bullet list for fast scanning",
+      "Strong CTA strip"
+    ],
+    "tools": [
+      "Canva",
+      "Adobe Photoshop (finishing)"
+    ],
+    "tags": [
+      "high-contrast",
+      "hierarchy",
+      "icons",
+      "recruitment"
+    ],
+    "img": "assets/img/hiring.jpeg",
+    "palette": [
+      "#1a1617",
+      "#542f18",
+      "#1f5760",
+      "#5e645e",
+      "#985d20",
+      "#f8e899"
+    ]
+  },
+  {
+    "id": "spring",
+    "title": "Spring Festival",
+    "category": "Event Marketing",
+    "format": "Poster (Vertical)",
+    "file": "/mnt/data/FC594116-8129-4CE4-8FDF-30069C3E1C71.jpeg",
+    "summary": "Bright seasonal event poster designed for high-energy student engagement across print and social.",
+    "typography": [
+      "Large rounded display for event title (friendly + festive)",
+      "Simple sans for logistics (date/time/location)"
+    ],
+    "layout": [
+      "Big title + ribbon subhead",
+      "Information block with pictographic icons",
+      "Feature pills for activities"
+    ],
+    "tools": [
+      "Canva",
+      "Adobe Illustrator (icon tweaks)"
+    ],
+    "tags": [
+      "colorful",
+      "festive",
+      "icons",
+      "pills"
+    ],
+    "img": "assets/img/spring.jpeg",
+    "palette": [
+      "#e65e9c",
+      "#9d5be6",
+      "#605ce3",
+      "#ef9b5f",
+      "#f2696b",
+      "#5ddeed"
+    ]
+  },
+  {
+    "id": "tech",
+    "title": "Tech Networking Night",
+    "category": "Event Marketing",
+    "format": "Poster (Vertical)",
+    "file": "/mnt/data/973F4343-AC2B-42D5-9638-E2061D5F4CF9.jpeg",
+    "summary": "Minimalist, professional design with black/electric-blue palette and clean grid hierarchy.",
+    "typography": [
+      "Modern sans headline (e.g., Inter/SF Pro/Helvetica)",
+      "Uppercase microcopy for structure"
+    ],
+    "layout": [
+      "Centered headline stack",
+      "Three-column info bar (date/time/location)",
+      "Benefit list with simple pictograms"
+    ],
+    "tools": [
+      "Canva",
+      "Adobe Photoshop (contrast + sharpening)"
+    ],
+    "tags": [
+      "minimal",
+      "sleek",
+      "grid",
+      "professional"
+    ],
+    "img": "assets/img/tech.jpeg",
+    "palette": [
+      "#080b14",
+      "#23619b",
+      "#162336",
+      "#16345a",
+      "#565a65",
+      "#28496a"
+    ]
+  },
+  {
+    "id": "hiking",
+    "title": "Hiking Adventures",
+    "category": "Event Marketing",
+    "format": "Poster (Vertical)",
+    "file": "/mnt/data/776DE61B-FD74-43FE-B308-923847CBEA85.jpeg",
+    "summary": "Outdoor-themed poster using scenic imagery, wood texture, and clear logistics to drive signups.",
+    "typography": [
+      "Bold slab/display for title (outdoor signage feel)",
+      "Readable sans for details"
+    ],
+    "layout": [
+      "Hero scenic background",
+      "Wood sign title lockup",
+      "3 feature badges for quick value scan"
+    ],
+    "tools": [
+      "Canva",
+      "Adobe Photoshop (photo/color grading)"
+    ],
+    "tags": [
+      "outdoors",
+      "texture",
+      "badges",
+      "storytelling"
+    ],
+    "img": "assets/img/hiking.jpeg",
+    "palette": [
+      "#1d2719",
+      "#5b5925",
+      "#2e4a2a",
+      "#206fa5",
+      "#e2e8d6",
+      "#512e16"
+    ]
+  },
+  {
+    "id": "potato",
+    "title": "Potato Sampling Night",
+    "category": "Event Marketing",
+    "format": "Poster (Vertical)",
+    "file": "/mnt/data/D7197445-D812-4EAB-8CBF-1E860E95304A.jpeg",
+    "summary": "Red/black high-contrast food event poster with spotlight visuals and strong CTA band.",
+    "typography": [
+      "Thick display headline (impact + legibility)",
+      "Condensed sans for details"
+    ],
+    "layout": [
+      "Spotlight header",
+      "Large title center",
+      "Bottom dish tiles as menu preview"
+    ],
+    "tools": [
+      "Canva",
+      "Adobe Photoshop (lighting + cutouts)"
+    ],
+    "tags": [
+      "food",
+      "contrast",
+      "spotlight",
+      "tiles"
+    ],
+    "img": "assets/img/potato.jpeg",
+    "palette": [
+      "#180205",
+      "#99150c",
+      "#370305",
+      "#5f2016",
+      "#570405",
+      "#dc601d"
+    ]
+  },
+  {
+    "id": "karaoke",
+    "title": "Club Karaoke Night",
+    "category": "Event Marketing",
+    "format": "Poster + Sticker + Social",
+    "file": "/mnt/data/47BE04FC-714F-4301-B3A6-782B09D99688.jpeg",
+    "summary": "Neon nightlife theme with multi-format mockups (poster, sticker, social) for a cohesive campaign.",
+    "typography": [
+      "Bold display for title",
+      "Support sans for event details"
+    ],
+    "layout": [
+      "Primary poster hero",
+      "Secondary sticker circle lockup",
+      "Social preview panel for cross-platform consistency"
+    ],
+    "tools": [
+      "Canva",
+      "Adobe Illustrator (shape/lockups)"
+    ],
+    "tags": [
+      "neon",
+      "multi-format",
+      "campaign",
+      "music"
+    ],
+    "img": "assets/img/karaoke.jpeg",
+    "palette": [
+      "#1d0c32",
+      "#2a114f",
+      "#58165b",
+      "#fbd823",
+      "#991f64",
+      "#e9a824"
+    ]
+  },
+  {
+    "id": "logos",
+    "title": "Logo Concepts \u2014 Brand Set",
+    "category": "Branding",
+    "format": "Logo Grid",
+    "file": "/mnt/data/EC781398-0A79-45FC-8A25-ECC09DAF3C19.jpeg",
+    "summary": "Set of fictional brand marks exploring gradients, icons, and wordmark balance across industries.",
+    "typography": [
+      "Bold uppercase wordmarks",
+      "Clean sans tracking for readability"
+    ],
+    "layout": [
+      "Consistent padding + baseline alignment",
+      "Icon + wordmark lockup system",
+      "Background color to reinforce brand tone"
+    ],
+    "tools": [
+      "Adobe Illustrator",
+      "Canva (presentation)"
+    ],
+    "tags": [
+      "logos",
+      "wordmarks",
+      "gradients",
+      "systems"
+    ],
+    "img": "assets/img/logos.jpeg",
+    "palette": [
+      "#f2f2ee",
+      "#15274b",
+      "#28529d",
+      "#1f3585",
+      "#124b70",
+      "#f69f20"
+    ]
+  }
+]
